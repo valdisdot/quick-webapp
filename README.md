@@ -122,6 +122,11 @@
 
 ### 3. User and its UserDataSource - UserService - CurrentUserService
 
+> [!IMPORTANT]
+> Not fit for true security!
+> If so, use it locally or within a Shared Network/VPN.
+> If security is needed: [streamlit.user](https://docs.streamlit.io/develop/api-reference/user/st.user)
+
 > Provides a basic user management flow in `security.basic`.
 >
 > In `user`, defines the `User` class, serving as a Data Transfer Object (DTO) and record structure to hold user details, including roles, activity status, and service permissions.
